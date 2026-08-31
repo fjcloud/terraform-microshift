@@ -1,3 +1,5 @@
+
+
 # Deploy microshift with terraform
 
 This collections of playbooks/HCL files will permits you to deploy easily microshift on a cloud provider
@@ -10,6 +12,7 @@ This collections of playbooks/HCL files will permits you to deploy easily micros
 - podman >= 4.1.1
 - libvirt >= 8.0.0
 - jq
+- An SSH key pair at `~/.ssh/id_rsa`
 
 ```shell
 $ ansible-galaxy install -r requirements.yml
